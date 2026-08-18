@@ -211,11 +211,18 @@ img { max-width: 100%; display: block; }
   flex-direction: column;
   gap: 4px;
 }
-.stat__num, .stat__num-text {
+.stat__num {
   font-family: 'Manrope', sans-serif;
   font-size: 30px;
   font-weight: 800;
   color: var(--navy);
+}
+.stat__num-text {
+  font-family: 'Manrope', sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.25;
 }
 .stat__label {
   font-size: 13.5px;
@@ -309,6 +316,56 @@ img { max-width: 100%; display: block; }
 .adv__icon svg { width: 22px; height: 22px; }
 .adv h3 { font-size: 17px; margin-bottom: 8px; }
 .adv p { color: var(--text-muted); font-size: 14.5px; }
+
+/* Team */
+.team-block {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.team-block__gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.team-block__main {
+  grid-column: 1 / 3;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.team-block__thumb {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.team-block__quote {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 26px;
+  padding: 20px 22px;
+  background: var(--bg-alt);
+  border-radius: var(--radius);
+}
+.team-block__avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.team-block__quote p {
+  font-style: italic;
+  color: var(--navy);
+  font-size: 14.5px;
+  margin: 0;
+}
 
 /* Services */
 .service {
@@ -503,6 +560,7 @@ img { max-width: 100%; display: block; }
 .footer__col h4 { color: #fff; font-size: 15px; margin-bottom: 16px; }
 .footer__col a { display: block; font-size: 14px; margin-bottom: 10px; }
 .footer__col a:hover { color: #fff; }
+.footer__address { display: block; font-size: 14px; margin-bottom: 10px; }
 .footer__bottom {
   display: flex;
   justify-content: space-between;
@@ -571,6 +629,8 @@ img { max-width: 100%; display: block; }
   .steps { grid-template-columns: repeat(2, 1fr); }
   .form-block { grid-template-columns: 1fr; }
   .footer__inner { grid-template-columns: 1fr; }
+  .team-block { grid-template-columns: 1fr; }
+  .team-block__gallery { order: -1; }
 }
 
 @media (max-width: 560px) {
@@ -582,6 +642,9 @@ img { max-width: 100%; display: block; }
   .hero { padding: 44px 0 56px; }
   .hero h1 { font-size: 29px; }
   .section__head h2 { font-size: 26px; }
+  .team-block__main { height: 220px; }
+  .team-block__thumb { height: 130px; }
+  .team-block__quote { flex-direction: column; text-align: center; }
 }
 
 @media (max-width: 380px) {
