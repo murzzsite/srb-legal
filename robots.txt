@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://srb-360.ru/sitemap.xml
